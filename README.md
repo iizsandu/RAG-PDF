@@ -1,4 +1,4 @@
-# rag-tim
+# rag
 
 A Retrieval-Augmented Generation (RAG) pipeline that ingests PDFs and answers questions about them using vector search + an LLM.
 
